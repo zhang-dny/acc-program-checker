@@ -5,7 +5,7 @@
 Which ACC men's basketball teams are as good as their records, and which ones built their records on easy opponents? This project combines Bart Torvik's team ratings with ESPN game data in a SQLite database (`acc.db`), answers six questions with SQL, and publishes the results as a FastAPI web API.
 
 - **Team:** TEAM_MEMBERS
-- **Live API:** API_URL ([/docs](API_URL/docs))
+- **Live API:** https://zhangdanny.pythonanywhere.com ([/docs](https://zhangdanny.pythonanywhere.com/docs))
 - **Presentation video:** VIDEO_LINK
 
 ## Sources and pull dates
