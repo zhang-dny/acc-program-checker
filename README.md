@@ -6,7 +6,7 @@ Which ACC men's basketball teams are as good as their records, and which ones bu
 
 - **Team:** Danny Zhang and Antony Lin
 - **Live API:** https://zhangdanny.pythonanywhere.com ([/docs](https://zhangdanny.pythonanywhere.com/docs))
-- **Presentation video:** VIDEO_LINK
+- **Presentation video:** https://youtu.be/9Y0RW0rxtjU
 
 ## Sources and pull dates
 
